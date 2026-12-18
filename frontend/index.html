@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="启思离线学习实验。练习级数与收敛，体验断网保存答案和联网同步。">
+  <meta name="theme-color" content="#174b43">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="assets/index-e16918c734.css">
+  <title>启思 | 离线学习实验</title>
+</head>
+<body>
+  <header><div class="bar"><div class="brand"><img src="icons/icon-192.png" width="38" height="38" alt="">启思</div>
+    <div class="actions"><span id="display" class="pill">浏览器窗口</span><span id="network" class="pill">正在连接</span><button id="install" hidden>安装应用</button></div></div></header>
+  <main>
+    <div class="intro"><p class="tag">APP / PWA 实验 <span id="version">v7</span></p><h1>离线学习与同步</h1>
+      <p>完成一题练习。断网时答案先保存在本机，联网后自动提交。</p></div>
+    <p id="connection" class="notice" role="status" hidden>服务暂不可达。应用界面已加载，学习数据暂时无法更新。</p>
+    <div class="layout">
+      <section aria-labelledby="quiz-title"><h2 id="quiz-title">级数与收敛</h2>
+        <label for="learner">实验账号</label><select id="learner"><option value="u_1001">学习者 01</option><option value="u_1002">学习者 02</option><option value="u_1003">学习者 03</option></select>
+        <label for="question">练习题</label><select id="question" disabled><option>加载中</option></select>
+        <fieldset id="answers" disabled><legend id="prompt">正在读取题目</legend><div id="choices"></div></fieldset>
+        <button id="submit" class="primary" disabled>提交答案</button>
+        <p id="feedback" role="status"></p>
+      </section>
+      <aside aria-labelledby="progress-title">
+        <h2 id="progress-title">学习进度</h2>
+        <p class="metric"><span id="event-count">—</span> 次有效提交</p><p id="correct-count">答对次数尚未加载</p>
+        <details><summary>查看最近提交</summary><ol id="events"></ol></details>
+        <hr><h2>离线同步</h2>
+        <button id="sync">待同步 <span id="pending">0</span> 条</button>
+        <p id="sync-status" role="status">同步状态将在此显示。</p><ul id="failed"></ul>
+      </aside>
+    </div>
+  </main>
+  <script type="module" src="assets/index-d32e4dc982.js"></script>
+</body>
+</html>

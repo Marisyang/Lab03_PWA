@@ -2,6 +2,8 @@
 
 本项目是按实验指南重写的本地原型。包含三级数练习、可安装的 PWA、离线队列和 SQLite 答题事件记录。
 
+`flutter_app/` 为 Flutter 安卓客户端，复用同一后端。已在 Android 15 模拟器测试离线入队、恢复同步、重复请求去重和原生学习提醒。调试 APK 的测试地址为 `http://10.0.2.2:8037`，在根目录运行 `python server.py --port 8037` 即可为模拟器提供服务。详细构建步骤见 `flutter_app/README.md`。
+
 ## 运行
 
 安装 Python 3.9+。源码包附有前端构建产物，Windows 双击 `start_lab3.bat` 或在项目目录执行 `python server.py`。待服务启动后打开 [实验网页](http://127.0.0.1:8033/app/)。保持启动窗口打开。默认只监听本机环回地址。
